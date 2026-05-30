@@ -1,0 +1,11 @@
+/Users/mohamed/Desktop/BanqueApp/src/main/java/com/banque/actions/ClientAction.java
+/Users/mohamed/Desktop/BanqueApp/src/main/java/com/banque/actions/CompteAction.java
+/Users/mohamed/Desktop/BanqueApp/src/main/java/com/banque/actions/OperationAction.java
+/Users/mohamed/Desktop/BanqueApp/src/main/java/com/banque/actions/StatAction.java
+/Users/mohamed/Desktop/BanqueApp/src/main/java/com/banque/dao/ClientDAO.java
+/Users/mohamed/Desktop/BanqueApp/src/main/java/com/banque/dao/CompteDAO.java
+/Users/mohamed/Desktop/BanqueApp/src/main/java/com/banque/dao/DBConnection.java
+/Users/mohamed/Desktop/BanqueApp/src/main/java/com/banque/dao/OperationDAO.java
+/Users/mohamed/Desktop/BanqueApp/src/main/java/com/banque/forms/ClientForm.java
+/Users/mohamed/Desktop/BanqueApp/src/main/java/com/banque/forms/CompteForm.java
+/Users/mohamed/Desktop/BanqueApp/src/main/java/com/banque/forms/OperationForm.java

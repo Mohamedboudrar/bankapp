@@ -1,0 +1,11 @@
+com/banque/dao/ClientDAO.class
+com/banque/actions/ClientAction.class
+com/banque/actions/StatAction.class
+com/banque/dao/DBConnection.class
+com/banque/actions/CompteAction.class
+com/banque/dao/OperationDAO.class
+com/banque/forms/ClientForm.class
+com/banque/dao/CompteDAO.class
+com/banque/forms/OperationForm.class
+com/banque/forms/CompteForm.class
+com/banque/actions/OperationAction.class
